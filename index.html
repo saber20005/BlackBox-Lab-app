@@ -3,11 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090f20">
+<meta name="theme-color" content="#0a1220">
 <meta name="robots" content="noindex,follow">
 <title>مركز التطبيق | BLACKBOX Lab</title>
 <link rel="manifest" href="/experience/manifest.webmanifest">
 <link rel="icon" href="/experience/icon-192.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600&amp;family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;display=swap">
 <link rel="stylesheet" href="/experience/ui.css">
 <script type="module" src="/experience/ui.mjs"></script>
 <link rel="apple-touch-icon" sizes="180x180" href="/experience/apple-touch-icon.png">
@@ -16,17 +19,27 @@
 <main>
   <header class="hero">
     <a class="back" href="/">العودة إلى المنصة</a>
-    <div class="hero-title">
-      <img class="brand" src="/experience/icon-192.png" alt="" width="64" height="64">
-      <div>
-        <h1><bdi>BLACKBOX Lab</bdi></h1>
-        <p>طوّر مهاراتك العملية عبر المختبرات والمهام التدريبية الموجّهة.</p>
+    <div class="hero-layout">
+      <div class="hero-title">
+        <h1><bdi>BLACKBOX <span>Lab</span></bdi></h1>
+        <p>تدرّب على تحليل السجلات والأدلة عبر مختبرات ومهام تطبيقية بالعربية.</p>
+      </div>
+      <div class="brand-tile" aria-hidden="true">
+        <img src="/experience/icon-192.png" alt="" width="192" height="192">
       </div>
     </div>
   </header>
   <nav class="destinations" aria-label="روابط التدريب">
-    <a class="destination" href="/labs.html"><strong>المختبرات</strong><span>اختر مختبرًا حسب موضوع التدريب.</span></a>
-    <a class="destination" href="/mission-mode.html"><strong>المهام التدريبية</strong><span>تابع مهامك وراجع تقدّمك.</span></a>
+    <a class="destination destination-primary" href="/labs.html">
+      <strong>المختبرات</strong>
+      <span>اختر مختبرًا حسب موضوع التدريب.</span>
+      <span class="destination-arrow" aria-hidden="true">←</span>
+    </a>
+    <a class="destination" href="/mission-mode.html">
+      <strong>المهام التدريبية</strong>
+      <span>تابع مهامك وراجع تقدّمك.</span>
+      <span class="destination-arrow" aria-hidden="true">←</span>
+    </a>
   </nav>
   <div class="features">
     <section aria-labelledby="install-heading">

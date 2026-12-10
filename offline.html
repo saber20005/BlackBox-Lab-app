@@ -7,6 +7,7 @@
   header { background: linear-gradient(135deg, #193457, #111e2e 72%); border-block-start: 2px solid #74adff; }
   .wordmark { margin: 0 0 .5rem; color: #a0c8ff; font: 600 1rem/1.4 "IBM Plex Mono", ui-monospace, monospace; }
   a { display: inline-flex; align-items: center; min-height: 44px; color: #a0c8ff; text-underline-offset: .2em; }
+  nav { display: flex; flex-wrap: wrap; gap: 0 16px; }
   h1, h2 { margin: 0; line-height: 1.45; }
   h1 { font-size: clamp(1.6rem, 5vw, 2.4rem); }
   h2 { font-size: 1.2rem; }
@@ -15,4 +16,7 @@
   summary { min-height: 44px; padding-block: 8px; cursor: pointer; }
   :where(a, summary):focus-visible { outline: 3px solid #a0c8ff; outline-offset: 3px; }
   code { direction: ltr; unicode-bidi: isolate; color: #a0c8ff; overflow-wrap: anywhere; }
-</style></head><body><main><header><p class="wordmark"><bdi>BLACKBOX Lab</bdi></p><h1>دليل التدريب دون اتصال</h1><p>مادة عامة للقراءة والمراجعة فقط. لا حسابات، لا نقاط ولا مزامنة أو حفظ نتائج.</p><a href="/">العودة عند توفر الاتصال ←</a></header><section><h2>أساسيات الطرفية</h2><p>تدرّب داخل مختبر محلي مصرح به. اشرح وظيفة كل أمر قبل تشغيله.</p><details><summary><code>pwd</code> — أين أنا؟</summary><p>يعرض مسار مجلد العمل الحالي.</p></details><details><summary><code>ls</code> — ماذا يوجد هنا؟</summary><p>يسرد أسماء الملفات والمجلدات.</p></details><details><summary><code>grep FAILED logs/auth.log</code> — ماذا أبحث عنه؟</summary><p>يعرض الأسطر المطابقة لكلمة FAILED من ملف السجل المحلي. وجودها لا يثبت وحده وقوع اختراق.</p></details></section><section><h2>مراجعة ذاتية</h2><p>إذا وجدت عدة محاولات فاشلة، ما الدليل الإضافي اللازم قبل استنتاج نجاح تسجيل دخول غير مصرح؟</p><details><summary>راجع الفكرة</summary><p>قارن سجل المحاولات مع نجاح المصادقة ومصدرها والتوقيت والسياق. لا تعتمد على مؤشر منفرد.</p></details></section></main></body></html>
+</style></head><body><main><header><p class="wordmark"><bdi>BLACKBOX Lab</bdi></p><h1>دليل التدريب دون اتصال</h1><p>مادة عامة للقراءة والمراجعة فقط. لا حسابات، لا نقاط ولا مزامنة أو حفظ نتائج.</p><nav aria-label="العودة عند توفر الاتصال">
+  <a href="/experience/index.html">فتح مركز التطبيق</a>
+  <a href="/">الصفحة الرئيسية</a>
+</nav></header><section><h2>أساسيات الطرفية</h2><p>تدرّب داخل مختبر محلي مصرح به. اشرح وظيفة كل أمر قبل تشغيله.</p><details><summary><code>pwd</code> — أين أنا؟</summary><p>يعرض مسار مجلد العمل الحالي.</p></details><details><summary><code>ls</code> — ماذا يوجد هنا؟</summary><p>يسرد أسماء الملفات والمجلدات.</p></details><details><summary><code>grep FAILED logs/auth.log</code> — ماذا أبحث عنه؟</summary><p>يعرض الأسطر المطابقة لكلمة FAILED من ملف السجل المحلي. وجودها لا يثبت وحده وقوع اختراق.</p></details></section><section><h2>مراجعة ذاتية</h2><p>إذا وجدت عدة محاولات فاشلة، ما الدليل الإضافي اللازم قبل استنتاج نجاح تسجيل دخول غير مصرح؟</p><details><summary>راجع الفكرة</summary><p>قارن سجل المحاولات مع نجاح المصادقة ومصدرها والتوقيت والسياق. لا تعتمد على مؤشر منفرد.</p></details></section></main></body></html>

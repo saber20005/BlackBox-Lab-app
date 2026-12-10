@@ -38,6 +38,14 @@
     {
       "name": "دليل التدريب العام",
       "url": "/experience/offline.html"
+    },
+    {
+      "name": "المختبرات",
+      "url": "/labs.html"
+    },
+    {
+      "name": "المهام التدريبية",
+      "url": "/mission-mode.html"
     }
   ]
 }
